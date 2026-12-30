@@ -17,11 +17,7 @@ function LoginForm() {
           required
         />
 
-<<<<<<< HEAD
         <button type="submit">Przejdź do logowania</button>
-=======
-        <button type="submit">Zaloguj do konta</button>
->>>>>>> fix/button-label
       </form>
     </section>
   );
