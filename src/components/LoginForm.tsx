@@ -17,7 +17,7 @@ function LoginForm() {
           required
         />
 
-        <button type="submit">Zaloguj się</button>
+        <button type="submit">Zaloguj do konta</button>
       </form>
     </section>
   );
